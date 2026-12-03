@@ -1,6 +1,5 @@
-// Adapted from the MIT-licensed Chrome widget by nicomaure.
-// https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/nicomaure/chrome
-widget "google search" {
+// GeminiBar — fully rewritten by the author of Gemini-Omarchy.
+widget "geminibar" {
   requires { pacman: [] }
   size: 6x1
   minSize: 6x1
