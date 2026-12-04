@@ -1,4 +1,4 @@
-# Gemini Omarchy
+# Oma Search
 
 Widget para o [Omalauncher](https://github.com/SimonSchubert/omalauncher) com acesso rápido à pesquisa do Google e ao Google AI Mode, seguindo as cores do tema atual do Omarchy.
 
@@ -16,6 +16,12 @@ Widget para o [Omalauncher](https://github.com/SimonSchubert/omalauncher) com ac
 
 ![Widget em tela cheia](docs/screenshots/widget-screen.png)
 
+## Base e créditos
+
+Este widget é adaptado de [google search](https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/bokarev-a/google-search), de **bokarev-a**, que por sua vez adapta o widget [chrome](https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/nicomaure/chrome), de **nicomaure**. Os dois são licenciados sob a licença MIT; os créditos e os links estão também no cabeçalho de `oma-search.owl`.
+
+Alterações e manutenção: [edevsiv](https://github.com/edevsiv).
+
 ## Requisitos
 
 - Android com Omalauncher instalado.
@@ -27,7 +33,7 @@ Widget para o [Omalauncher](https://github.com/SimonSchubert/omalauncher) com ac
 
 ### Instalação manual
 
-1. Copie `google-search.owl` para:
+1. Copie `oma-search.owl` para:
 
    ```text
    ~/.config/omalauncher/widgets/
@@ -36,7 +42,7 @@ Widget para o [Omalauncher](https://github.com/SimonSchubert/omalauncher) com ac
 2. Valide o widget:
 
    ```bash
-   owl-check ~/.config/omalauncher/widgets/google-search.owl
+   owl-check ~/.config/omalauncher/widgets/oma-search.owl
    ```
 
 3. Adicione o widget à tela inicial pelo editor/layout do Omalauncher.
@@ -48,15 +54,15 @@ As alterações salvas são recarregadas automaticamente pelo Omalauncher.
 Dentro do clone deste repositório:
 
 ```bash
-cp google-search.owl ~/.config/omalauncher/widgets/
-owl-check ~/.config/omalauncher/widgets/google-search.owl
+cp oma-search.owl ~/.config/omalauncher/widgets/
+owl-check ~/.config/omalauncher/widgets/oma-search.owl
 ```
 
 ## Como usar
 
 ### Pesquisa textual
 
-Toque no campo **Pergunte ao Gemini**, digite a pesquisa e pressione Enter. O resultado será aberto no Google.
+Toque no campo **Pesquise no Google**, digite a pesquisa e pressione Enter. O resultado será aberto no Google.
 
 ### Pesquisa por voz
 
@@ -79,7 +85,7 @@ O widget não fixa cores. Ele usa as variáveis de tema do Omalauncher, incluind
 ## Estrutura
 
 ```text
-google-search.owl                 # Widget
+oma-search.owl                    # Widget
 docs/screenshots/widget-preview.png
 docs/screenshots/widget-screen.png
 LICENSE                            # Licença MIT
@@ -90,7 +96,7 @@ LICENSE                            # Licença MIT
 Depois de modificar o arquivo:
 
 ```bash
-owl-check google-search.owl
+owl-check oma-search.owl
 ```
 
 O comando verifica a sintaxe e gera imagens de prévia em `.preview/`.
@@ -99,11 +105,8 @@ O comando verifica a sintaxe e gera imagens de prévia em `.preview/`.
 
 - A pesquisa por voz depende do reconhecedor de fala e das permissões do Android.
 - O AI Mode depende da disponibilidade regional e da versão do Google.
-- O widget abre os serviços oficiais do Google; não contém uma implementação própria do Gemini.
+- O widget abre os serviços oficiais do Google; não contém uma implementação própria de IA.
 
 ## Licença
 
 MIT. Consulte [`LICENSE`](LICENSE).
-
-O widget original foi adaptado do trabalho de nicomaure:
-<https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/nicomaure/chrome>.

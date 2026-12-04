@@ -1,11 +1,15 @@
-// GeminiBar — fully rewritten by the author of Gemini-Omarchy.
-widget "geminibar" {
+// Adapted from "google search" by bokarev-a (MIT), itself adapted from the
+// MIT-licensed "chrome" widget by nicomaure:
+// https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/bokarev-a/google-search
+// https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/nicomaure/chrome
+// Changes and maintenance by edevsiv.
+widget "oma search" {
   requires { pacman: [] }
   size: 6x1
   minSize: 6x1
   padding: 10
 
-  meta { owl: 16; description: "EN: Google search, voice search and AI Mode. PT: Pesquisa Google, pesquisa por voz e AI Mode."; version: "1.3.0"; license: "MIT"; category: "productivity" }
+  meta { owl: 16; description: "EN: Google search, voice search and AI Mode. PT: Pesquisa Google, pesquisa por voz e AI Mode."; version: "1.3.1"; license: "MIT"; category: "productivity" }
 
   let google = "com.google.android.googlequicksearchbox"
   let googleSearch = "https://www.google.com/gasearch"
@@ -13,8 +17,8 @@ widget "geminibar" {
   let aiSecondary = mix(accent, foreground, 0.55)
 
   strings {
-    en { placeholder: "Ask Gemini" }
-    pt { placeholder: "Pergunte ao Gemini" }
+    en { placeholder: "Search Google" }
+    pt { placeholder: "Pesquise no Google" }
   }
 
   source said = android.speech
